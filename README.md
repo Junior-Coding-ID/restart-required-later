@@ -1,4 +1,7 @@
 # Restart Required to Update: The Honest One
+[![Competition](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/competitions/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![Rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/Junior-Coding-ID/restart-required-later/rank.svg)](https://make.fun/competitions/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![Reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/Junior-Coding-ID/restart-required-later/reward.svg)](https://make.fun/competitions/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
 One-line entry for the make.fun bounty
 [Restart Required to Update: The Honest One](https://make.fun/competitions/u-bryanphan-restart-required-to-update-the-honest-one-38780de7).
